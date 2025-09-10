@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-page="quizzes">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#10b981" />
+  <title>Eco‑Quest | Quizzes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="quizzes">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">🌎 Eco‑Quest</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html" class="active">Quizzes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="badges.html">Badges</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="right-rail">
+        <span id="hello-chip" class="chip chip-emerald hidden"></span>
+        <a class="btn btn-primary hide-sm" href="quizzes.html">Start Quiz</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="py">
+    <div class="container">
+      <h1>Pick your mission</h1>
+      <p class="muted">Each quiz has 5 quick questions with instant feedback.</p>
+
+      <div id="quizzes-list" class="grid-3 gap"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between items-center gap">
+      <div>© <span id="year"></span> Eco‑Quest</div>
+      <div class="muted center">Built by Team Eco‑Quest for the Hackathon.</div>
+      <div class="row gap">
+        <a href="badges.html" class="link">Badges</a>
+        <a href="leaderboard.html" class="link">Leaderboard</a>
+        <a href="about.html" class="link">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

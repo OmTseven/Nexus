@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-page="about">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#10b981" />
+  <title>Eco‑Quest | About Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="about">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">🌎 Eco‑Quest</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="badges.html">Badges</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+      <div class="right-rail">
+        <span id="hello-chip" class="chip chip-emerald hidden"></span>
+        <a class="btn btn-primary hide-sm" href="quizzes.html">Start Quiz</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="py">
+    <div class="container">
+      <section class="hero about-hero">
+        <div class="grid-2">
+          <div class="fade-in">
+            <h1>About Eco‑Quest</h1>
+            <p class="muted">Playful learning for a greener future.</p>
+          </div>
+          <div class="slide-up">
+            <div class="hero-art card p-lg">
+              <svg class="media" viewBox="0 0 640 360">
+                <defs>
+                  <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ecfccb" />
+                    <stop offset="1" stop-color="#bae6fd" />
+                  </linearGradient>
+                </defs>
+                <rect width="640" height="360" rx="24" fill="url(#gg)"/>
+                <rect x="60" y="240" width="520" height="18" rx="9" fill="#34d399" opacity="0.6"/>
+                <circle cx="120" cy="110" r="42" fill="#22c55e" opacity="0.8"/>
+                <circle cx="200" cy="90" r="24" fill="#60a5fa" opacity="0.7"/>
+                <circle cx="520" cy="160" r="28" fill="#fde68a" opacity="0.7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card p-lg mt">
+        <h2>Our Mission</h2>
+        <p class="muted">We believe environmental education should be engaging, practical, and hopeful. Eco‑Quest turns complex topics into short, playful experiences so students can:</p>
+        <ul class="list mt">
+          <li>Build real‑world habits (recycling right, saving water, choosing clean energy).</li>
+          <li>Understand the “why” behind sustainability with bite‑sized stories.</li>
+          <li>Celebrate progress through badges, points, and friendly competition.</li>
+        </ul>
+      </section>
+
+      <section class="card p-lg mt">
+        <h2>Who We Are</h2>
+        <p class="muted">We’re students at XYZ College who love design, technology, and the planet.</p>
+        <div class="team-grid mt">
+          <div class="team-card">
+            <div class="avatar">C1</div>
+            <div class="bold">Candidate 1</div>
+            <div class="muted text-sm">Content & Research</div>
+          </div>
+          <div class="team-card">
+            <div class="avatar">C2</div>
+            <div class="bold">Candidate 2</div>
+            <div class="muted text-sm">Frontend & UX</div>
+          </div>
+          <div class="team-card">
+            <div class="avatar">C3</div>
+            <div class="bold">Candidate 3</div>
+            <div class="muted text-sm">Illustrations</div>
+          </div>
+          <div class="team-card">
+            <div class="avatar">C4</div>
+            <div class="bold">Candidate 4</div>
+            <div class="muted text-sm">Animations</div>
+          </div>
+          <div class="team-card">
+            <div class="avatar">C5</div>
+            <div class="bold">Candidate 5</div>
+            <div class="muted text-sm">Testing</div>
+          </div>
+          <div class="team-card">
+            <div class="avatar">C6</div>
+            <div class="bold">Candidate 6</div>
+            <div class="muted text-sm">Deployment</div>
+          </div>
+        </div>
+        <p class="muted mt text-sm">All of us are students of XYZ College.</p>
+      </section>
+
+      <section class="card p-lg mt">
+        <h2>Contact</h2>
+        <div class="grid-2">
+          <div>
+            <p><strong>Email:</strong> hello@eco-quest.site</p>
+            <p><strong>Phone:</strong> +1 (555) 012‑3456</p>
+            <p><strong>Address:</strong> XYZ College, Green Street, City 12345</p>
+            <p><strong>Website:</strong> www.eco-quest.site</p>
+            <div class="row gap mt-sm">
+              <a class="link" href="#" aria-label="Instagram">Instagram</a>
+              <a class="link" href="#" aria-label="Twitter">Twitter</a>
+              <a class="link" href="#" aria-label="YouTube">YouTube</a>
+            </div>
+          </div>
+          <form class="col gap" onsubmit="event.preventDefault(); alert('Thanks! We will get back to you soon.');">
+            <label class="bold">Send us a message</label>
+            <input class="input" placeholder="Your name" required />
+            <input class="input" type="email" placeholder="Your email" required />
+            <textarea class="input" placeholder="Your message" rows="4" required></textarea>
+            <button class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between items-center gap">
+      <div>© <span id="year"></span> Eco‑Quest</div>
+      <div class="muted center">Built by Team Eco‑Quest for the Hackathon.</div>
+      <div class="row gap">
+        <a href="badges.html" class="link">Badges</a>
+        <a href="leaderboard.html" class="link">Leaderboard</a>
+        <a href="about.html" class="link">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

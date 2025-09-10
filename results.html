@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-page="results">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#10b981" />
+  <title>Eco‑Quest | Results</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="results">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">🌎 Eco‑Quest</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="badges.html">Badges</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="right-rail">
+        <span id="hello-chip" class="chip chip-emerald hidden"></span>
+        <a class="btn btn-primary hide-sm" href="quizzes.html">Start Quiz</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="py">
+    <div class="container">
+      <h1>Your Results</h1>
+      <p id="results-theme" class="muted"></p>
+
+      <div class="grid-2 gap mt">
+        <div class="card p-lg">
+          <div class="score-big" id="results-score">0</div>
+          <div class="muted">out of <span id="results-total">500</span> points</div>
+          <div class="mt">Correct answers: <span id="results-correct">0</span>/<span id="results-totalq">5</span></div>
+          <div id="total-line" class="mt hidden"></div>
+          <div id="rank-line" class="mt hidden"></div>
+        </div>
+        <div class="card p-lg center col gap">
+          <div id="badge-container"></div>
+          <div class="bold" id="badge-title"></div>
+          <p class="muted" id="badge-message"></p>
+        </div>
+      </div>
+
+      <div id="confetti" class="confetti hidden" aria-hidden="true"></div>
+
+      <div id="save-card" class="card p-lg mt hidden">
+        <h3>Save your score</h3>
+        <p class="muted text-sm">Add your name to the leaderboard (local demo).</p>
+        <div class="row gap mt">
+          <input id="name-input" class="input" placeholder="Your name (e.g., Alex S.)" />
+          <button id="save-score" class="btn btn-primary">Save</button>
+        </div>
+        <div id="save-note" class="muted text-sm mt"></div>
+      </div>
+
+      <div class="row wrap gap mt">
+        <a href="leaderboard.html" class="btn btn-secondary">View Leaderboard</a>
+        <a href="quizzes.html" class="btn btn-primary">Try another theme</a>
+        <a href="index.html" class="btn btn-secondary">Home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between items-center gap">
+      <div>© <span id="year"></span> Eco‑Quest</div>
+      <div class="muted center">Built by Team Eco‑Quest for the Hackathon.</div>
+      <div class="row gap">
+        <a href="badges.html" class="link">Badges</a>
+        <a href="leaderboard.html" class="link">Leaderboard</a>
+        <a href="about.html" class="link">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

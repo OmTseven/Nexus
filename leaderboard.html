@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-page="leaderboard">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#10b981" />
+  <title>Eco‑Quest | Leaderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="leaderboard">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">🌎 Eco‑Quest</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="leaderboard.html" class="active">Leaderboard</a>
+        <a href="badges.html">Badges</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="right-rail">
+        <span id="hello-chip" class="chip chip-emerald hidden"></span>
+        <a class="btn btn-primary hide-sm" href="quizzes.html">Start Quiz</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="py">
+    <div class="container">
+      <h1>Eco‑Hero Leaderboard</h1>
+      <p class="muted">Top scores from our eco‑warriors.</p>
+
+      <div id="your-rank" class="rank-summary hidden mt"></div>
+      <ol id="leaderboard-list" class="mt col gap" aria-live="polite"></ol>
+
+      <div class="muted text-sm mt">
+        Note: Pre‑filled demo scores shown. Your saved results (local) also appear here.
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between items-center gap">
+      <div>© <span id="year"></span> Eco‑Quest</div>
+      <div class="muted center">Built by Team Eco‑Quest for the Hackathon.</div>
+      <div class="row gap">
+        <a href="badges.html" class="link">Badges</a>
+        <a href="leaderboard.html" class="link">Leaderboard</a>
+        <a href="about.html" class="link">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

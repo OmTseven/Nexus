@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#10b981" />
+  <title>Eco‑Quest: Your Mission to Save the Planet</title>
+  <meta name="description" content="Gamified environmental education platform with quizzes, badges, and leaderboards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">🌎 Eco‑Quest</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="quizzes.html">Quizzes</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="badges.html">Badges</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="right-rail">
+        <span id="hello-chip" class="chip chip-emerald hidden"></span>
+        <a class="btn btn-primary hide-sm" href="quizzes.html">Start Quiz</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Onboarding overlay -->
+  <div id="onboard" class="overlay hidden" aria-modal="true" role="dialog">
+    <div class="modal">
+      <div class="row between items-center">
+        <h3 class="bold">Welcome to Eco‑Quest</h3>
+        <button id="skip-onboard" class="link-sm" onclick="ecoSkip()">Skip</button>
+      </div>
+      <div class="onboard-grid mt">
+        <div class="center">
+          <svg viewBox="0 0 120 120" class="char-lg" aria-hidden="true">
+            <ellipse cx="60" cy="70" rx="35" ry="40" fill="#34D399" />
+            <circle cx="50" cy="60" r="6" fill="#0f172a" />
+            <circle cx="70" cy="60" r="6" fill="#0f172a" />
+            <rect x="52" y="75" width="16" height="10" rx="5" fill="#065f46" class="mouth talking" />
+            <path d="M58 30 C 30 30, 40 10, 58 18" fill="#10b981" />
+            <path d="M62 30 C 90 30, 80 10, 62 18" fill="#10b981" />
+          </svg>
+          <div class="chip chip-emerald mt-sm">Sprout</div>
+        </div>
+        <div>
+          <div class="speech-bubble">
+            <p class="bold">Hi! I’m Sprout. Here’s why Eco‑skills matter:</p>
+            <ul class="list mt-sm">
+              <li>Plastic pollution harms wildlife and enters our food chain.</li>
+              <li>Wasted water strains rivers, lakes, and aquifers.</li>
+              <li>Fossil fuels heat our planet — renewables can help.</li>
+            </ul>
+            <div class="mt">
+              <label for="nameField" class="bold">What’s your name?</label>
+              <div class="row gap mt-sm">
+                <input id="nameField" class="input" placeholder="e.g., Alex S." />
+                <button id="start-btn" class="btn btn-primary" onclick="ecoStart()">Let’s go</button>
+              </div>
+              <div id="name-note" class="muted text-sm mt-sm"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container grid-2">
+        <div class="fade-in">
+          <h1>Eco‑Quest: Your Mission to Save the Planet</h1>
+          <p class="muted">Learn, play, and level up your eco‑skills. Take quick quizzes, earn badges (Bronze → Diamond), and climb the leaderboard!</p>
+          <div class="row gap">
+            <a href="quizzes.html" class="btn btn-primary">Start Quiz</a>
+            <a href="#story" class="btn btn-secondary">See the Story</a>
+          </div>
+        </div>
+        <div class="slide-up">
+          <div class="hero-art card p-lg">
+            <svg width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Nature illustration">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#a7f3d0" />
+                  <stop offset="1" stop-color="#bae6fd" />
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" rx="24" fill="url(#g)"/>
+              <circle cx="520" cy="80" r="40" fill="#93c5fd"/>
+              <circle cx="540" cy="100" r="20" fill="#7dd3fc" opacity="0.6"/>
+              <rect x="40" y="260" width="560" height="24" rx="12" fill="#10b981" opacity="0.6"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Story -->
+    <section id="story" class="story">
+      <div class="container">
+        <h2 class="section-title">A quick story</h2>
+
+        <div class="card p-lg">
+          <div class="chat-grid">
+            <div class="character">
+              <div class="char-figure" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="media">
+                  <ellipse cx="60" cy="70" rx="35" ry="40" fill="#34D399" />
+                  <circle cx="50" cy="60" r="6" fill="#0f172a" />
+                  <circle cx="70" cy="60" r="6" fill="#0f172a" />
+                  <rect x="52" y="75" width="16" height="10" rx="5" fill="#065f46" class="mouth mouth-sprout" />
+                  <path d="M58 30 C 30 30, 40 10, 58 18" fill="#10b981" />
+                  <path d="M62 30 C 90 30, 80 10, 62 18" fill="#10b981" />
+                </svg>
+              </div>
+              <div class="chip chip-emerald">Sprout</div>
+            </div>
+
+            <div class="speech">
+              <div id="chatText" class="speech-bubble" aria-live="polite"></div>
+            </div>
+
+            <div class="character">
+              <div class="char-figure" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="media">
+                  <path d="M60 15 C 60 15, 90 45, 90 70 C 90 92, 75 105, 60 105 C 45 105, 30 92, 30 70 C 30 45, 60 15, 60 15 Z" fill="#60A5FA" />
+                  <circle cx="50" cy="60" r="6" fill="#0f172a" />
+                  <circle cx="70" cy="60" r="6" fill="#0f172a" />
+                  <rect x="52" y="75" width="16" height="10" rx="5" fill="#1e40af" class="mouth mouth-drop" />
+                </svg>
+              </div>
+              <div class="chip chip-sky">Drop</div>
+            </div>
+          </div>
+
+          <div class="center mt">
+            <a href="quizzes.html" class="btn btn-primary">Take the Eco‑Quiz</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py">
+      <div class="container">
+        <div class="card p-lg row between items-center gap">
+          <div>
+            <h3>Ready to become an Eco‑Hero?</h3>
+            <p class="muted">Choose a theme and earn your badge today.</p>
+          </div>
+          <a href="quizzes.html" class="btn btn-primary">Start Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between items-center gap">
+      <div>© <span id="year"></span> Eco‑Quest</div>
+      <div class="muted center">Built by Team Eco‑Quest for the Hackathon.</div>
+      <div class="row gap">
+        <a href="badges.html" class="link">Badges</a>
+        <a href="leaderboard.html" class="link">Leaderboard</a>
+        <a href="about.html" class="link">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <!-- Onboarding fallback: always works -->
+  <script>
+    (function(){
+      var overlay = document.getElementById('onboard');
+      var chip = document.getElementById('hello-chip');
+      var note = document.getElementById('name-note');
+
+      function ensurePlayer(name){
+        try {
+          var list = JSON.parse(localStorage.getItem('ecoquest:leaderboard') || '[]');
+          if (!list.some(function(e){ return e.name === name; })) {
+            list.push({ name: name, score: 0, note: 'New Eco‑Hero' });
+            localStorage.setItem('ecoquest:leaderboard', JSON.stringify(list));
+          }
+        } catch(e) {}
+      }
+      window.ecoSkip = function(){ if (overlay) overlay.style.display = 'none'; };
+      window.ecoStart = function(){
+        var nameField = document.getElementById('nameField');
+        var val = (nameField && nameField.value || '').trim();
+        if (!val) { if (note) note.textContent = 'Please enter your name to get started.'; return; }
+        try { localStorage.setItem('ecoquest:username', val); } catch(e){}
+        ensurePlayer(val);
+        if (chip) { chip.textContent = 'Hi, ' + val + '!'; chip.classList.remove('hidden'); }
+        if (overlay) overlay.style.display = 'none';
+      };
+
+      var saved = (localStorage.getItem('ecoquest:username') || '').trim();
+      if (!saved) { if (overlay) overlay.style.display = 'flex'; }
+      else {
+        if (overlay) overlay.style.display = 'none';
+        if (chip) { chip.textContent = 'Hi, ' + saved + '!'; chip.classList.remove('hidden'); }
+        ensurePlayer(saved);
+      }
+    })();
+  </script>
+</body>
+</html>
